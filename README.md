@@ -14,10 +14,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0009-palindrome-number) |
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0002-add-two-numbers) |
 | [0234-palindrome-linked-list](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0234-palindrome-linked-list) |
 ## Two Pointers
 |  |
@@ -30,5 +32,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0002-add-two-numbers) |
 | [0234-palindrome-linked-list](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0234-palindrome-linked-list) |
 <!---LeetCode Topics End-->
