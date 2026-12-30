@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0070-climbing-stairs) |
+| [0171-excel-sheet-column-number](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0171-excel-sheet-column-number) |
 ## Linked List
 |  |
 | ------- |
@@ -54,4 +55,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0070-climbing-stairs) |
+## String
+|  |
+| ------- |
+| [0171-excel-sheet-column-number](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0171-excel-sheet-column-number) |
 <!---LeetCode Topics End-->
