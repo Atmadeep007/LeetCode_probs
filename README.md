@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0001-two-sum) |
+| [0142-linked-list-cycle-ii](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0142-linked-list-cycle-ii) |
 ## Math
 |  |
 | ------- |
@@ -20,10 +21,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0002-add-two-numbers) |
+| [0142-linked-list-cycle-ii](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0234-palindrome-linked-list) |
 ## Two Pointers
 |  |
 | ------- |
+| [0142-linked-list-cycle-ii](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0142-linked-list-cycle-ii) |
 | [0234-palindrome-linked-list](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0234-palindrome-linked-list) |
 ## Stack
 |  |
@@ -34,4 +37,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0002-add-two-numbers) |
 | [0234-palindrome-linked-list](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0234-palindrome-linked-list) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
