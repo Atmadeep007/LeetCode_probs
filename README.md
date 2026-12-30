@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0009-palindrome-number) |
+| [0070-climbing-stairs](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0070-climbing-stairs) |
 ## Linked List
 |  |
 | ------- |
@@ -41,4 +42,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0142-linked-list-cycle-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0070-climbing-stairs) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Atmadeep007/LeetCode_probs/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
